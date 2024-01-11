@@ -55,9 +55,20 @@ The planner module has a number of event listeners, for relevant events such as 
 | Step pending \mod_planner\event\step_pending | Participating | Read | planner_userstep |
 | Start date updated for steps \mod_planner\event\step_updated | Participating | Read | planner_userstep |
 
-Capabilities
+## Capabilities
 The Planner module capabilities are used in site, course and module contexts.
 | Capability name | Manager | Teacher | Student | Auth user |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | Add a new Planner mod/planner:addinstance | Allow | Allow |  |  |
 | Manage planner activities mod/planner:manageplanner | Allow | Allow |  |  |
+| Manage planner activities mod/planner:manageplanner | Allow | Allow |  |  |
+| Manage planner activities mod/planner:manageplanner | Allow | Allow |  |  |
+
+Access to any given planner activity is controlled by capabilities and users must have the correct capabilities in the correct context.
+* 'mod/planner:addinstance' capability - Add a new planner.
+* 'mod/planner:manageplanner' capability - Manage planner activities.
+* 'mod/planner:managetemplates' capability - Manage planner templates.
+* 'mod/planner:view' capability - View a planner activity instance.
+## Support and FAQs
+We are planning to add a support and FAQs section shortly.
+

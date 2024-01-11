@@ -35,7 +35,7 @@ This plugin has been developed and is maintained by Brickfield Education Labs on
 If you wish to contribute funding to the ongoing development of features and / or maintenance of the plugin, please contact DCU Teaching Enhancement with the subject line "Moodle Planner".
 
 ## Documentation
-All documentation for this plugin will be maintained at INSERT WEBPAGE HERE
+All documentation for this plugin will be maintained at the [Brickfield planner helpdocs here](http://www.brickfield.ie/plannerhelpdocs).
 
 Users are encouraged to browse shared Planner templates at [MoodleNet](https://moodle.net/), which they can copy and paste into their own templates on their own Moodle. Users are also encouraged to share any templates they create themselves.
 

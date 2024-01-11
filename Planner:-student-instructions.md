@@ -17,8 +17,8 @@ Planner can help you get organised for an Assignment or Quiz by breaking down th
 
 ## Using Calendar to stay on top of Planner dates
 Your end dates for Planner steps are automatically added to your Moodle Calendar as events in order to help you stay on top of things. Should you choose to re-calculate the end date for your steps in a Planner, the Calendar events are subsequently updated.
-1. Select the down carat next to your name in the top right corner of Moodle
-2. Choose **Calendar**
-3. Browse through the month to locate the events for Planner
-4. Select an event to open up a modal window with its details, including date, step name and a link to the course where the Planner is located
-5. Choose the **View** link to go to the Planner activity
+1. Select the down carat next to your name in the top right corner of Moodle.
+2. Choose **Calendar**.
+3. Browse through the month to locate the events for Planner.
+4. Select an event to open up a modal window with its details, including date, step name and a link to the course where the Planner is located.
+5. Choose the **View** link to go to the Planner activity.

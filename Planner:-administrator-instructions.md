@@ -62,7 +62,7 @@ The Planner module capabilities are used in site, course and module contexts.
 | Add a new Planner mod/planner:addinstance | Allow | Allow |  |  |
 | Manage planner activities mod/planner:manageplanner | Allow | Allow |  |  |
 | Manage planner activities mod/planner:manageplanner | Allow | Allow |  |  |
-| Manage planner activities mod/planner:manageplanner | Allow | Allow |  |  |
+| Manage planner activities mod/planner:manageplanner |  |  |  | Allow |
 
 Access to any given planner activity is controlled by capabilities and users must have the correct capabilities in the correct context.
 * 'mod/planner:addinstance' capability - Add a new planner.

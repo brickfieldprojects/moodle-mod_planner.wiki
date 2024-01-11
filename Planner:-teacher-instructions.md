@@ -17,7 +17,7 @@ Before adding a Planner to your course, you need to add an Assignment or Quiz.
 4. Next to *Information on course page*, choose the level of information from the Planner you wish to display to students when they see Planner on the course page.
 5. Use the *Select activity* dropdown menu to select an Assignment or Quiz to associate the Planner with - one Planner can only be linked to one activity, and vice versa.
 6. Use the *Template* dropdown menu to select a template to use for this Planner, from any available global templates or your own personal templates - allow a moment for the page to refresh.
-7. If you wish to amend the instance of the template you have selected, follow these next instructions; if you wish to use the template as is, skip to instruction 8.
+7. If you wish to amend the instance of the template you have selected, follow these next instructions; if you wish to use the template as is, skip to instruction 8 now.
   1. Alter any of the steps if required, by editing the text in the the *Step X name*, *Step X time allocation* and *Step X description* fields.
     1. Note the time allocation is the percentage of time you wish students to spend on that particular step - a number is all that should be entered, no percentage symbol is required, and all steps' time allocation should add up to 100.
   2. If you need to remove a step, delete the text in the step's name, time allocation and description fields.

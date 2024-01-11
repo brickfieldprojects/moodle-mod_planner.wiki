@@ -49,8 +49,15 @@ The default timing setting for each planner scheduled task is set to run every 2
 ## Event Observers
 The planner module has a number of event listeners, for relevant events such as the step changed to completed or pending and start date being updated for steps.
 
-| Syntax | Description |
-| ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text | 
+| Event name | Education level | Query type | Affected table |
+| ----------- | ----------- | ----------- | ----------- |
+| Step completed \mod_planner\event\step_completed | Participating | Read | planner_userstep |
+| Step pending \mod_planner\event\step_pending | Participating | Read | planner_userstep |
+| Start date updated for steps \mod_planner\event\step_updated | Participating | Read | planner_userstep |
 
+Capabilities
+The Planner module capabilities are used in site, course and module contexts.
+| Capability name | Manager | Teacher | Student | Auth user |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Add a new Planner mod/planner:addinstance | Allow | Allow |  |  |
+| Manage planner activities mod/planner:manageplanner | Allow | Allow |  |  |

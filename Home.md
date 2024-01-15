@@ -32,7 +32,7 @@ This plugin has been developed to work on Moodle releases 4.1, 4.2 and 4.3.
 
 ## Development
 This plugin has been developed and is maintained by Brickfield Education Labs on behalf of DCU Teaching Enhancement Unit. Brickfield Education Lab is unable to provide support or respond to queries/feature requests for this plugin.
-If you wish to contribute funding to the ongoing development of features and / or maintenance of the plugin, please contact [DCU Teaching Enhancement Unit](teaching.enhancement@dcu.ie) with the subject line "Moodle Planner".
+If you wish to contribute funding to the ongoing development of features and / or maintenance of the plugin, please contact [DCU Teaching Enhancement Unit](mailto:teaching.enhancement@dcu.ie) with the subject line "Moodle Planner".
 
 ## Documentation
 All documentation for this plugin will be maintained at the [Brickfield planner helpdocs here](http://www.brickfield.ie/plannerhelpdocs).

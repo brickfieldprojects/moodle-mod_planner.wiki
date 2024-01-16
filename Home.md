@@ -3,6 +3,10 @@
 ## What is Planner?
 Planner is a Moodle activity plugin which aims to support students in preparing for assessment. It is a time management and organisation tool. It should be of particular use to students who need additional and/or explicit guidance and support in this regard.
 
+For installation options, you can either:
+* Use the [git clone option here](https://github.com/brickfieldprojects/moodle-mod_planner.git). 
+* Use the [git ZIP option here](https://github.com/brickfieldprojects/moodle-mod_planner), clicking on the "**<> Code button**" and then the "Download ZIP" option.
+
 [Administrator specific instructions are here](https://github.com/brickfieldprojects/moodle-mod_planner/wiki/Planner:-administrator-instructions).
 
 [Teacher specific instructions are here](https://github.com/brickfieldprojects/moodle-mod_planner/wiki/Planner:-teacher-instructions).

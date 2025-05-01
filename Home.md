@@ -41,7 +41,7 @@ If you wish to contribute funding to the ongoing development of features and / o
 ## Documentation
 All documentation for this plugin will be maintained at the [Brickfield planner helpdocs here](http://www.brickfield.ie/plannerhelpdocs).
 
-Users are encouraged to browse shared Planner templates at [MoodleNet](https://moodle.net/), which they can copy and paste into their own templates on their own Moodle. Users are also encouraged to share any templates they create themselves.
+Users are encouraged to browse shared Planner templates at [MoodleNet](https://moodle.net/search?q=planner%20templates), which they can copy and paste into their own templates on their own Moodle. Users are also encouraged to share any templates they create themselves.
 
 
 
